@@ -1,0 +1,11 @@
+{
+  "title": "Proyecto.alerta_mesh",
+  "description": "Generates clear and innovative web pages quickly, helping users create engaging and modern online content with ease and clarity.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
