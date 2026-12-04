@@ -1,4 +1,4 @@
-// Demo que abre el botón "Probar el simulador" de la portada.
+// Demo que abren el botón "Probar el simulador" y la opción "Demo" del menú.
 export const DEMO_SIMULADOR_URL = 'https://alertamesh-demo.vercel.app/'
 
 // Enlace a la otra web.

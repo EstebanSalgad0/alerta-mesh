@@ -54,7 +54,7 @@ export function Footer() {
         <div className="border-t border-white/10 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-white/30 text-xs">© {new Date().getFullYear()} Alerta-Mesh · Universidad Autónoma de Chile</p>
           <div className="flex gap-6">
-            {NAV_ITEMS.slice(0, 5).map(n => (
+            {NAV_ITEMS.filter(n => !n.external).slice(0, 5).map(n => (
               <a key={n.href} href={n.href} className="text-white/30 text-xs hover:text-white/70 transition-colors">{n.label}</a>
             ))}
           </div>
