@@ -1,3 +1,4 @@
+import { DEMO_SIMULADOR_URL } from '../config'
 import { ExternalLink } from './ExternalLink'
 import { PhotoSlot } from './PhotoSlot'
 import { D } from './shared'
@@ -29,7 +30,7 @@ export function Hero() {
             ))}
           </div>
           <div className="flex flex-wrap gap-4">
-            <a href="#simulador" className="px-6 py-3 rounded-full bg-[#C62828] text-white font-semibold text-sm hover:bg-[#8E1A1A] transition-colors">Probar el simulador →</a>
+            <a href={DEMO_SIMULADOR_URL} target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-full bg-[#C62828] text-white font-semibold text-sm hover:bg-[#8E1A1A] transition-colors">Probar el simulador →</a>
             <a href="#app-movil" className="px-6 py-3 rounded-full border border-white/30 text-white font-semibold text-sm hover:bg-white/10 transition-colors">Ver la app</a>
             <ExternalLink className="px-6 py-3 rounded-full border border-white/30 text-white font-semibold text-sm hover:bg-white/10 transition-colors" />
           </div>
